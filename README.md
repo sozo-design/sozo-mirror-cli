@@ -49,6 +49,10 @@ Then open **Settings** to add the sites dashboard address, your CoreFinity token
 | ![Settings](screenshots/settings-light.png) | ![Checks passing](screenshots/checks-passing-light.png) |
 | ![Review before copying](screenshots/review-light.png) | ![A copy running](screenshots/running-light.png) |
 
+## Download a copy
+
+**Download** (in the top bar) saves a PII-stripped copy of a client's live database on your computer as one encrypted file, for example to hand to an agency or to keep as an archive. You choose the client, the databases, a folder and a passphrase (at least 16 characters, never stored). The file is opened with any age-compatible tool (`age -d`). The app deletes it after seven days at most. You can choose a PII-stripped copy (customer, order and quote data is removed before it leaves the live server) or a full backup, which needs the client's name typed to confirm and is recorded in the history. Images are not available yet.
+
 ## Command line
 
 ```
